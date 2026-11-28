@@ -1,0 +1,438 @@
+{
+ "version": 1,
+ "seq": 18,
+ "seqMov": 0,
+ "renovado": "2026-11-23",
+ "tareas": [
+  {
+   "id": 1,
+   "tarea": "Post del lunes, jueves y domingo: pieza gráfica y caption",
+   "cliente": "Hotel Ermita Cartagena",
+   "tipo": "Fija",
+   "frecuencia": "Semanal",
+   "responsable": "Luisa",
+   "semana": "2026-11-23",
+   "horas": 6.0,
+   "fecha": "2026-11-25",
+   "prioridad": "Alta",
+   "estado": "Hecha",
+   "notas": "La fecha límite es el día de publicación. Las horas son estimadas, ajustar.",
+   "hechaEl": "2026-11-25"
+  },
+  {
+   "id": 2,
+   "tarea": "Historias todos los días Ermita",
+   "cliente": "Hotel Ermita Cartagena",
+   "tipo": "Fija",
+   "frecuencia": "Semanal",
+   "responsable": "Luisa",
+   "semana": "2026-11-23",
+   "horas": 3.0,
+   "fecha": "2026-11-29",
+   "prioridad": "Media",
+   "estado": "En curso",
+   "notas": "La fecha límite es el día de publicación. Las horas son estimadas, ajustar.",
+   "hechaEl": null
+  },
+  {
+   "id": 3,
+   "tarea": "Weekly silBe Lunes",
+   "cliente": "silBe",
+   "tipo": "Fija",
+   "frecuencia": "Semanal",
+   "responsable": "Paula",
+   "semana": "2026-11-23",
+   "horas": 2.0,
+   "fecha": "2026-11-23",
+   "prioridad": "Media",
+   "estado": "Por hacer",
+   "notas": "Lunes o martes, 1 hora.",
+   "hechaEl": null
+  },
+  {
+   "id": 4,
+   "tarea": "Revisión de parrilla con Silvy",
+   "cliente": "silBe",
+   "tipo": "Fija",
+   "frecuencia": "Semanal",
+   "responsable": "Paula",
+   "semana": null,
+   "horas": null,
+   "fecha": null,
+   "prioridad": "Media",
+   "estado": "Por hacer",
+   "notas": "Jueves, 1 hora, según disponibilidad de Silvy.",
+   "hechaEl": null
+  },
+  {
+   "id": 5,
+   "tarea": "Reuniones con Mariana e Isabella para reorganizar ideas y parrilla",
+   "cliente": "silBe",
+   "tipo": "Fija",
+   "frecuencia": "2 por semana",
+   "responsable": "Paula",
+   "semana": null,
+   "horas": null,
+   "fecha": null,
+   "prioridad": "Media",
+   "estado": "Por hacer",
+   "notas": "Falta definir su duración.",
+   "hechaEl": null
+  },
+  {
+   "id": 6,
+   "tarea": "Comité Creativo <> sBS",
+   "cliente": "silBe",
+   "tipo": "Fija",
+   "frecuencia": "Mensual",
+   "responsable": "Paula",
+   "semana": null,
+   "horas": null,
+   "fecha": null,
+   "prioridad": "Media",
+   "estado": "Por hacer",
+   "notas": "1 hora, un lunes al mes.",
+   "hechaEl": null
+  },
+  {
+   "id": 7,
+   "tarea": "Planeación de la parrilla de contenido",
+   "cliente": "silBe",
+   "tipo": "Fija",
+   "frecuencia": "Semanal",
+   "responsable": "Paula",
+   "semana": null,
+   "horas": null,
+   "fecha": null,
+   "prioridad": "Media",
+   "estado": "Por hacer",
+   "notas": "Poner horas por semana.",
+   "hechaEl": null
+  },
+  {
+   "id": 8,
+   "tarea": "Guiones de los videos con Silvy",
+   "cliente": "silBe",
+   "tipo": "Fija",
+   "frecuencia": "Semanal",
+   "responsable": "Paula",
+   "semana": null,
+   "horas": null,
+   "fecha": null,
+   "prioridad": "Media",
+   "estado": "Por hacer",
+   "notas": "Mariana graba con Silvy. Poner horas por semana.",
+   "hechaEl": null
+  },
+  {
+   "id": 9,
+   "tarea": "Reporte \"wins de la semana\"",
+   "cliente": "silBe",
+   "tipo": "Fija",
+   "frecuencia": "Semanal",
+   "responsable": "Paula",
+   "semana": null,
+   "horas": null,
+   "fecha": null,
+   "prioridad": "Media",
+   "estado": "Por hacer",
+   "notas": "Poner horas por semana.",
+   "hechaEl": null
+  },
+  {
+   "id": 10,
+   "tarea": "Viaje a Medellín: trabajo en equipo con las CMs",
+   "cliente": "silBe",
+   "tipo": "Esporádica",
+   "frecuencia": "Variable",
+   "responsable": "Paula",
+   "semana": null,
+   "horas": null,
+   "fecha": null,
+   "prioridad": "Media",
+   "estado": "Por hacer",
+   "notas": "Cargar la semana y las horas cuando haya fecha.",
+   "hechaEl": null
+  },
+  {
+   "id": 11,
+   "tarea": "Reto de fin de año",
+   "cliente": "silBe",
+   "tipo": "Esporádica",
+   "frecuencia": "Única vez",
+   "responsable": "Paula",
+   "semana": null,
+   "horas": null,
+   "fecha": null,
+   "prioridad": "Media",
+   "estado": "En curso",
+   "notas": null,
+   "hechaEl": null
+  },
+  {
+   "id": 12,
+   "tarea": "Crear contenido Optics",
+   "cliente": "Optics",
+   "tipo": "Esporádica",
+   "frecuencia": "Única vez",
+   "responsable": "David",
+   "semana": null,
+   "horas": 6.0,
+   "fecha": null,
+   "prioridad": "Media",
+   "estado": "En curso",
+   "notas": null,
+   "hechaEl": null
+  },
+  {
+   "id": 13,
+   "tarea": "Post de Oryza",
+   "cliente": "Oryza & Co.",
+   "tipo": "Esporádica",
+   "frecuencia": "Única vez",
+   "responsable": "David",
+   "semana": null,
+   "horas": null,
+   "fecha": null,
+   "prioridad": "Media",
+   "estado": "Por hacer",
+   "notas": null,
+   "hechaEl": null
+  },
+  {
+   "id": 14,
+   "tarea": "Propuesta KBridge",
+   "cliente": null,
+   "tipo": "Esporádica",
+   "frecuencia": "Única vez",
+   "responsable": "Luisa",
+   "semana": null,
+   "horas": null,
+   "fecha": null,
+   "prioridad": "Media",
+   "estado": "Por hacer",
+   "notas": null,
+   "hechaEl": null
+  },
+  {
+   "id": 15,
+   "tarea": "Parrilla de Diciembre Ermita",
+   "cliente": "Hotel Ermita Cartagena",
+   "tipo": "Fija",
+   "frecuencia": "Mensual",
+   "responsable": "Luisa",
+   "semana": null,
+   "horas": null,
+   "fecha": null,
+   "prioridad": "Media",
+   "estado": "Por hacer",
+   "notas": null,
+   "hechaEl": null
+  },
+  {
+   "id": 16,
+   "tarea": "Contenido Pilates",
+   "cliente": null,
+   "tipo": "Esporádica",
+   "frecuencia": "Única vez",
+   "responsable": "Luisa",
+   "semana": null,
+   "horas": null,
+   "fecha": null,
+   "prioridad": "Media",
+   "estado": "Por hacer",
+   "notas": null,
+   "hechaEl": null
+  },
+  {
+   "id": 17,
+   "tarea": "Contenido Parrilla Sonno",
+   "cliente": "Sonno Homes",
+   "tipo": "Fija",
+   "frecuencia": "Mensual",
+   "responsable": "David",
+   "semana": null,
+   "horas": null,
+   "fecha": null,
+   "prioridad": "Media",
+   "estado": "Por hacer",
+   "notas": null,
+   "hechaEl": null
+  },
+  {
+   "id": 18,
+   "tarea": "Contenido Semanal Sonno",
+   "cliente": "Sonno Homes",
+   "tipo": "Fija",
+   "frecuencia": "Semanal",
+   "responsable": "David",
+   "semana": null,
+   "horas": null,
+   "fecha": null,
+   "prioridad": "Media",
+   "estado": "Por hacer",
+   "notas": null,
+   "hechaEl": null
+  }
+ ],
+ "historial": [],
+ "movimientos": [],
+ "config": {
+  "clientes": [
+   "Hotel Ermita Cartagena",
+   "silBe",
+   "Silvy Araujo",
+   "Joanna Peña",
+   "Optics",
+   "Oryza & Co.",
+   "Sonno Homes",
+   "Bright Co. (interno)"
+  ],
+  "equipo": [
+   {
+    "nombre": "Paula",
+    "email": "bright.co.concept@gmail.com",
+    "trabajo": 30,
+    "reuniones": 2,
+    "colchon": 5
+   },
+   {
+    "nombre": "Luisa",
+    "email": "luisafergonzalezg2004@gmail.com",
+    "trabajo": 21,
+    "reuniones": 0,
+    "colchon": 0
+   },
+   {
+    "nombre": "David",
+    "email": "davidesuancha1206@gmail.com",
+    "trabajo": 21,
+    "reuniones": 0,
+    "colchon": 0
+   }
+  ],
+  "umbral": 0.85
+ },
+ "finanzas": {
+  "anio": 2026,
+  "saldoInicial": 0,
+  "trmDefecto": 4000,
+  "diasAlerta": 7,
+  "trm": [
+   4000,
+   4000,
+   4000,
+   4000,
+   4000,
+   4000,
+   4000,
+   4000,
+   4000,
+   4000,
+   4000,
+   4000
+  ],
+  "categorias": [
+   {
+    "categoria": "Fee mensual cliente",
+    "tipo": "Ingreso",
+    "bloque": "Ingresos"
+   },
+   {
+    "categoria": "Proyecto puntual",
+    "tipo": "Ingreso",
+    "bloque": "Ingresos"
+   },
+   {
+    "categoria": "Consultoría",
+    "tipo": "Ingreso",
+    "bloque": "Ingresos"
+   },
+   {
+    "categoria": "Reembolso",
+    "tipo": "Ingreso",
+    "bloque": "Ingresos"
+   },
+   {
+    "categoria": "Otros ingresos",
+    "tipo": "Ingreso",
+    "bloque": "Ingresos"
+   },
+   {
+    "categoria": "Nómina",
+    "tipo": "Egreso",
+    "bloque": "Nómina y equipo"
+   },
+   {
+    "categoria": "Seguridad social",
+    "tipo": "Egreso",
+    "bloque": "Nómina y equipo"
+   },
+   {
+    "categoria": "Honorarios freelance",
+    "tipo": "Egreso",
+    "bloque": "Nómina y equipo"
+   },
+   {
+    "categoria": "Plataformas / Software",
+    "tipo": "Egreso",
+    "bloque": "Plataformas"
+   },
+   {
+    "categoria": "Arriendo / Oficina",
+    "tipo": "Egreso",
+    "bloque": "Operación"
+   },
+   {
+    "categoria": "Servicios públicos",
+    "tipo": "Egreso",
+    "bloque": "Operación"
+   },
+   {
+    "categoria": "Internet / Telefonía",
+    "tipo": "Egreso",
+    "bloque": "Operación"
+   },
+   {
+    "categoria": "Contador",
+    "tipo": "Egreso",
+    "bloque": "Operación"
+   },
+   {
+    "categoria": "Bancos / Comisiones",
+    "tipo": "Egreso",
+    "bloque": "Operación"
+   },
+   {
+    "categoria": "Impuestos",
+    "tipo": "Egreso",
+    "bloque": "Adicionales"
+   },
+   {
+    "categoria": "Publicidad",
+    "tipo": "Egreso",
+    "bloque": "Adicionales"
+   },
+   {
+    "categoria": "Transporte / Viáticos",
+    "tipo": "Egreso",
+    "bloque": "Adicionales"
+   },
+   {
+    "categoria": "Producción",
+    "tipo": "Egreso",
+    "bloque": "Adicionales"
+   },
+   {
+    "categoria": "Equipos",
+    "tipo": "Egreso",
+    "bloque": "Adicionales"
+   },
+   {
+    "categoria": "Otros",
+    "tipo": "Egreso",
+    "bloque": "Adicionales"
+   }
+  ]
+ }
+}
